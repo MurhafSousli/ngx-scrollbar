@@ -4,7 +4,10 @@
   // It seems that the only way around this is by disabling the overscroll behavior
   // The other option is to give up the sticky scrollbar method and use an absolute position scrollbars
   // In case scroll bounce needs to be disabled
-  overscroll-behavior: var(--scrollbar-overscroll-behavior, initial);
+  // Use 'contain' by default to prevent scroll chaining, otherwise the browser may keep
+  // scrolling the parent container after reaching the edge and ignore the reversed direction
+  // until the pointer is moved, see https://github.com/MurhafSousli/ngx-scrollbar/issues/732
+  overscroll-behavior: var(--scrollbar-overscroll-behavior, contain);
 
   &[mobile="true"] {
     // Viewport overscroll behavior in case of mobile devices

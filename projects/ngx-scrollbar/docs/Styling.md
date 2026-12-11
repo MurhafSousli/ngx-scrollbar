@@ -38,7 +38,7 @@ The recommended way to apply these overrides globally is by using the @include s
 | `hover-opacity-transition-enter-duration` | 0                 | Hover effect transition enter duration                   |
 | `hover-opacity-transition-leave-duration` | 0.4s              | Hover effect transition leave duration                   |
 | `hover-opacity-transition-leave-delay`    | 1s                | Hover effect transition enter delay                      |
-| `overscroll-behavior`                     | initial           | Adjust Overscroll behavior                               |
+| `overscroll-behavior`                     | contain           | Adjust Overscroll behavior                               |
 | `mobile-overscroll-behavior`              | none              | Adjust Overscroll behavior on Mobile browsers            |
 | `button-gap`                              | 0px               | The space between the button and the track               |
 | `button-shape`                            | 0px               | Scrollbar buttons border radius                          |
