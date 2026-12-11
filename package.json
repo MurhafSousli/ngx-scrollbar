@@ -62,7 +62,7 @@
     "@angular/cli": "^21.2.9",
     "@angular/compiler-cli": "^21.2.11",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "^1.66.0",
     "@types/express": "^5.0.1",
     "@types/node": "^24.12.2",
     "@vitest/browser-playwright": "^4.1.5",
@@ -70,7 +70,7 @@
     "angular-eslint": "21.3.1",
     "eslint": "^10.2.1",
     "ng-packagr": "^21.2.3",
-    "playwright": "^1.59.1",
+    "playwright": "^1.66.0",
     "typescript": "~5.9.2",
     "typescript-eslint": "8.59.1",
     "vitest": "^4.1.5"
