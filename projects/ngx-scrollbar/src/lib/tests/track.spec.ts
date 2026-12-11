@@ -297,8 +297,9 @@ describe('Scrollbar track', () => {
     clientY = clientY + 5;
     trackYDebugElement.nativeElement.dispatchEvent(new PointerEvent('pointermove', { clientY }));
 
-    // Ongoing click
-    await afterTimeout(120);
+    // Wait for the ongoing click to start scrolling, which confirms the pointerover
+    // subscription is active before the mouse leaves and re-enters the track
+    await vi.waitFor(() => expect(adapter.scrollTop).toBeGreaterThanOrEqual(200));
 
     // fake mouse out
     const scrollTopBeforeMouseOut: number = adapter.scrollTop;
