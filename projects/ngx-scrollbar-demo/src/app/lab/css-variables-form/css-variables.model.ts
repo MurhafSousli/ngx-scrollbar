@@ -95,7 +95,7 @@ export const CSS_VARIABLES: CssVariablesControl = {
   },
   overscrollBehavior: {
     controlType: 'string',
-    defaultValue: 'initial'
+    defaultValue: 'contain'
   },
   hoverOpacityTransitionLeaveDuration: {
     controlType: 'string',
