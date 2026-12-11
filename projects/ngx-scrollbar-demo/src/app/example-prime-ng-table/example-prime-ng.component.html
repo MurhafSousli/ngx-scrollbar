@@ -64,14 +64,14 @@
                scrollHeight="250px"
                [virtualScroll]="true"
                [virtualScrollItemSize]="46">
-        <ng-template pTemplate="header" let-columns>
+        <ng-template #header let-columns>
           <tr>
             @for (col of columns; track col.header) {
               <th style="width: 25%;">{{ col.header }}</th>
             }
           </tr>
         </ng-template>
-        <ng-template pTemplate="body"
+        <ng-template #body
                      let-rowData
                      let-columns="columns">
           <tr style="height:46px">
@@ -98,7 +98,7 @@
       <p-scroller [items]="cars"
                   [itemSize]="50"
                   scrollHeight="200px">
-        <ng-template pTemplate="item" let-item>
+        <ng-template #item let-item>
           <div class="item">{{ item.vin }}</div>
         </ng-template>
       </p-scroller>

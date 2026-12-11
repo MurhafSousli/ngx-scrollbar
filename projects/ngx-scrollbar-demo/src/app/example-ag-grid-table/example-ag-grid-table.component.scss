@@ -11,16 +11,16 @@
     thumb-active-color: var(--color-primary),
   ));
 
-  ::ng-deep {
-    .ag-body-vertical-scroll,
-    .ag-body-horizontal-scroll {
-      display: none;
-    }
+    ::ng-deep {
+      .ag-body-vertical-scroll,
+      .ag-body-horizontal-scroll {
+        display: none;
+      }
 
-    .ag-body-viewport {
-      overflow: hidden;
+      scrollbar-y .ng-scrollbar-track-wrapper {
+        inset-block-start: var(--ag-internal-header-rows-height, 0px);
     }
-  }
+    }
 }
 
 ag-grid-angular {
@@ -29,7 +29,6 @@ ag-grid-angular {
   --ag-header-column-resize-handle-color: var(--surface-container-high);
   --ag-header-background-color: var(--surface-container);
   --ag-range-selection-border-color: var(--color-primary);
-  --ag-active-color: var(--color-primary);
   --ag-accent-color: var(--color-primary);
   --ag-text-color: #ece0da;
   --ag-font-size: 12px;

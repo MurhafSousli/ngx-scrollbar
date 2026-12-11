@@ -1,10 +1,11 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { ApplicationRef, Component, ElementRef, inject, Signal, viewChild } from '@angular/core';
+import { ApplicationRef, Component, ElementRef, inject, Signal, viewChild, ChangeDetectionStrategy } from '@angular/core';
 import { vi } from 'vitest';
 import { NgScrollbarAnywhere, NgScrollbar, NgScrollbarExt, NgScrollbarRef } from 'ngx-scrollbar';
 
 @Component({
   selector: 'sample-lib',
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <div #host id="target" style="height: 100px">
       <div class="content" style="height: 500px"></div>

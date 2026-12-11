@@ -16,8 +16,14 @@
   },
   "exports": {
     ".": {
-      "sass": "./_index.scss"
-    }
+      "sass": "./_index.scss",
+      "default": "./src/public-api.ts"
+    },
+    "./addons": "./addons/src/public_api.ts",
+    "./cdk": "./cdk/src/public_api.ts",
+    "./mat": "./mat/src/public_api.ts",
+    "./reached-event": "./reached-event/src/public_api.ts",
+    "./smooth-scroll": "./smooth-scroll/src/public_api.ts"
   },
   "keywords": [
     "scrollbar",
@@ -29,9 +35,6 @@
     "@angular/core": ">=20.0.0",
     "@angular/cdk": ">=20.0.0",
     "rxjs": ">=7.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false
 }

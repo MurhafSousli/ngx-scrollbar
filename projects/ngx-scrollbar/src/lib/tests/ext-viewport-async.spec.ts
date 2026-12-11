@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { Component, DebugElement, input, InputSignal, signal } from '@angular/core';
+import { Component, DebugElement, input, InputSignal, signal, ChangeDetectionStrategy } from '@angular/core';
 import { outputToObservable } from '@angular/core/rxjs-interop';
 import { NgScrollbarExt, NgScrollbarModule, ViewportAdapter } from 'ngx-scrollbar';
 import { firstValueFrom } from 'rxjs';
@@ -8,6 +8,7 @@ import { afterTimeout } from './common-test';
 
 @Component({
   selector: 'sample-lib',
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     @if (show()) {
       <div class="my-custom-viewport" style="background:green; width: 100px; height: 100px">
@@ -31,6 +32,7 @@ class SampleLibComponent {
 
 @Component({
   imports: [NgScrollbarModule, SampleLibComponent],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ng-scrollbar [externalViewport]="externalViewport"
                   [externalContentWrapper]="externalContentWrapper"

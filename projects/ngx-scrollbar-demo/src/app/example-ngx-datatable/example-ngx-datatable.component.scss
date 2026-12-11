@@ -19,11 +19,13 @@ ng-scrollbar {
     }
 
     .ngx-datatable.material {
-      .datatable-body .datatable-body-row .datatable-body-cell,
-      .datatable-footer,
-      .datatable-footer .datatable-pager a,
-      .datatable-footer .datatable-pager li.disabled a {
+      .datatable-body .datatable-body-row .datatable-body-cell {
         color: var(--mat-sidenav-content-text-color) !important;
+      }
+
+      .datatable-footer,
+      .datatable-footer .datatable-pager button {
+        color: #fff !important;
       }
 
       .datatable-body .datatable-body-row {

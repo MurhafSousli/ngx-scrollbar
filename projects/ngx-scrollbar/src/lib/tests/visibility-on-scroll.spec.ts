@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { Component, signal, WritableSignal } from '@angular/core';
+import { Component, signal, WritableSignal, ChangeDetectionStrategy } from '@angular/core';
 import { outputToObservable } from '@angular/core/rxjs-interop';
 import { vi } from 'vitest';
 import { firstValueFrom } from 'rxjs';
@@ -17,6 +17,7 @@ import { NgScrollHoverVisibility } from 'ngx-scrollbar/addons';
       <div style="width: 300px; height: 300px"></div>
     </ng-scrollbar>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [NgScrollbarModule, NgScrollHoverVisibility]
 })
 class TestComponent {

@@ -3,6 +3,7 @@ import { FormsModule } from '@angular/forms';
 import { MatCardModule } from '@angular/material/card';
 import { TableModule } from 'primeng/table';
 import { SelectModule } from 'primeng/select';
+import { ScrollerModule } from 'primeng/scroller';
 import { NgScrollbarExt, NgScrollbarAsyncViewport, NgScrollbarAnywhere, NgScrollbarRef } from 'ngx-scrollbar';
 import { Chance } from 'chance';
 
@@ -27,6 +28,7 @@ interface City {
   selector: 'app-example-prime-ng-table',
   imports: [
     TableModule,
+    ScrollerModule,
     NgScrollbarExt,
     NgScrollbarAsyncViewport,
     MatCardModule,

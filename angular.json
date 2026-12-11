@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": false
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -99,20 +100,36 @@
     "ngx-scrollbar": {
       "projectType": "library",
       "root": "projects/ngx-scrollbar",
-      "sourceRoot": "projects/ngx-scrollbar/src",
+      "sourceRoot": "projects/ngx-scrollbar",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/ngx-scrollbar/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/ngx-scrollbar/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "production",
+          "options": {
+            "tsConfig": "projects/ngx-scrollbar/tsconfig.lib.json",
+            "outputPath": "dist/ngx-scrollbar",
+            "assets": [
+              {
+                "glob": "*",
+                "input": "projects/ngx-scrollbar/src/assets/",
+                "output": "assets"
+              },
+              {
+                "glob": "docs/*.md",
+                "input": "projects/ngx-scrollbar"
+              },
+              "projects/ngx-scrollbar/_index.scss"
+            ]
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test",

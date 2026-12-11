@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { Component, DebugElement, input, InputSignal } from '@angular/core';
+import { Component, DebugElement, input, InputSignal, ChangeDetectionStrategy } from '@angular/core';
 import { outputToObservable } from '@angular/core/rxjs-interop';
 import { afterEach, vi } from 'vitest';
 import { NgScrollbarExt, NgScrollbarModule } from 'ngx-scrollbar';
@@ -10,6 +10,7 @@ import { ScrollViewport, ViewportAdapter } from '../viewport';
 
 @Component({
   selector: 'sample-content',
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <div class="my-custom-viewport">
       @if (viewportOnly()) {
@@ -34,6 +35,7 @@ class SampleContentComponent {
 
 @Component({
   imports: [NgScrollbarModule, SampleContentComponent],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ng-scrollbar [externalViewport]="externalViewport"
                   [externalContentWrapper]="externalContentWrapper"

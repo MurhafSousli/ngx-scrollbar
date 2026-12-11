@@ -1,4 +1,4 @@
-import { Component, DebugElement, signal } from '@angular/core';
+import { Component, DebugElement, signal, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { outputToObservable } from '@angular/core/rxjs-interop';
@@ -9,6 +9,7 @@ import { afterTimeout } from './common-test';
 @Component({
   selector: 'sample-content',
   imports: [NgScrollbarExt, NgSyncSpacer],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ng-scrollbar externalViewport=".my-custom-viewport"
                   externalContentWrapper=".my-custom-content-wrapper"
