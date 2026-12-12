@@ -8,8 +8,7 @@ import {
   Signal,
   InputSignal,
   WritableSignal,
-  OutputEmitterRef,
-  ChangeDetectionStrategy
+  OutputEmitterRef
 } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { MatIconModule } from '@angular/material/icon';
@@ -22,7 +21,6 @@ import { MatButtonToggleModule } from '@angular/material/button-toggle';
   selector: 'app-smooth-scroll-form',
   templateUrl: './smooth-scroll-form.component.html',
   styleUrl: './smooth-scroll-form.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [MatButtonToggleModule, FormsModule, MatFormFieldModule, MatInputModule, MatButtonModule, MatIconModule]
 })
 export class SmoothScrollFormComponent {

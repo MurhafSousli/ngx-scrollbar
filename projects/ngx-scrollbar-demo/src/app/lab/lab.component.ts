@@ -1,12 +1,4 @@
-import {
-  Component,
-  inject,
-  signal,
-  viewChild,
-  Signal,
-  WritableSignal,
-  ChangeDetectionStrategy
-} from '@angular/core';
+import { Component, inject, signal, viewChild, Signal, WritableSignal } from '@angular/core';
 
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { DomSanitizer, SafeStyle } from '@angular/platform-browser';
@@ -54,7 +46,6 @@ import { SmoothScrollFormComponent, SmoothScrollOptionsForm } from './smooth-scr
   ],
   templateUrl: './lab.component.html',
   styleUrl: './lab.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class LabComponent {
 

@@ -1,4 +1,4 @@
-import { Component, effect, inject, ChangeDetectionStrategy } from '@angular/core';
+import { Component, effect, inject } from '@angular/core';
 import { from, Observable } from 'rxjs';
 import { SCROLLBAR_CONTROL, ScrollbarAdapter } from './scrollbar-adapter';
 import { ScrollbarManager } from '../utils/scrollbar-manager';
@@ -35,7 +35,6 @@ import { ScrollbarButton } from '../button/scrollbar-button';
   providers: [
     { provide: SCROLLBAR_CONTROL, useExisting: ScrollbarY }
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class ScrollbarY extends ScrollbarAdapter {
 
@@ -100,7 +99,6 @@ export class ScrollbarY extends ScrollbarAdapter {
   host: {
     '[attr.dir]': 'cmp.dir.valueSignal()'
   },
-  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class ScrollbarX extends ScrollbarAdapter {
 

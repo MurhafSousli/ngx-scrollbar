@@ -1,4 +1,4 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import { ScrollingModule } from '@angular/cdk/scrolling';
 import { MatCardModule } from '@angular/material/card';
 import { MatSelectModule } from '@angular/material/select';
@@ -13,7 +13,6 @@ import { CardComponent } from './card/card.component';
   selector: 'app-example-nested-virtual-scroll',
   templateUrl: './example-nested-virtual-scroll.component.html',
   styleUrl: './example-nested-virtual-scroll.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [
     MatCardModule,
     NgScrollbarModule,

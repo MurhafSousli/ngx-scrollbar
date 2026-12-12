@@ -9,8 +9,7 @@ import {
   OnDestroy,
   ElementRef,
   InputSignal,
-  OutputEmitterRef,
-  ChangeDetectionStrategy
+  OutputEmitterRef
 } from '@angular/core';
 import { ViewportAdapter } from 'ngx-scrollbar';
 import { ReachedEvent } from './reached.model';
@@ -30,8 +29,7 @@ import { ReachedEvent } from './reached.model';
            [attr.trigger]="event.trigger"></div>
     }
   `,
-  styleUrl: './reach-drop-observer.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush
+  styleUrl: './reach-drop-observer.scss'
 })
 export class ReachDropObserver implements OnDestroy {
 

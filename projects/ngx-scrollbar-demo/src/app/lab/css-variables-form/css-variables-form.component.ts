@@ -1,4 +1,4 @@
-import { Component, output, OnInit, OutputEmitterRef, ChangeDetectionStrategy, inject } from '@angular/core';
+import { Component, output, OnInit, OutputEmitterRef, inject } from '@angular/core';
 import { FormGroup, FormControl, FormsModule, ReactiveFormsModule, FormBuilder } from '@angular/forms';
 import { KeyValuePipe } from '@angular/common';
 import { ColorPickerDirective } from 'ngx-color-picker';
@@ -8,7 +8,6 @@ import { CSS_VARIABLES, CssVariablesControl, CssVariablesDict, CssVariablesModel
   selector: 'app-css-variables-form',
   templateUrl: './css-variables-form.component.html',
   styleUrl: './css-variables-form.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [FormsModule, ReactiveFormsModule, ColorPickerDirective, KeyValuePipe]
 })
 export class CssVariablesFormComponent implements OnInit {

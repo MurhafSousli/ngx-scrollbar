@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import {  MatButtonModule } from '@angular/material/button';
 import { MatDialog } from '@angular/material/dialog';
 import { ExampleVirtualScrollComponent } from '../example-virutal-scroll/example-virtual-scroll.component';
@@ -16,7 +16,6 @@ import { ExampleMatTimepickerComponent } from '../example-mat-timepicker/example
   selector: 'app-material-page',
   templateUrl: './material-page.component.html',
   styleUrl: './material-page.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [
     MatButtonModule,
     ExampleMatSelectComponent,

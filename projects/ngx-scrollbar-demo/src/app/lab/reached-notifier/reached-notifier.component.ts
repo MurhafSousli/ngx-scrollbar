@@ -1,11 +1,10 @@
-import { Component, ChangeDetectionStrategy, InputSignal, input } from '@angular/core';
+import { Component, InputSignal, input } from '@angular/core';
 import { MatChipsModule } from '@angular/material/chips';
 
 @Component({
   selector: 'app-reached-notifier',
   templateUrl: './reached-notifier.component.html',
   styleUrl: './reached-notifier.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [MatChipsModule]
 })
 export class ReachedNotifierComponent {

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { provideNativeDateAdapter } from '@angular/material/core';
 import { MatCardModule } from '@angular/material/card';
 import { MatInputModule } from '@angular/material/input';
@@ -10,7 +10,6 @@ import { NgScrollbarMatTimepicker } from 'ngx-scrollbar/mat';
   selector: 'app-example-mat-timepicker',
   templateUrl: './example-mat-timepicker.component.html',
   styleUrl: './example-mat-timepicker.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [provideNativeDateAdapter()],
   imports: [MatFormFieldModule, MatInputModule, MatTimepickerModule, NgScrollbarMatTimepicker, MatCardModule]
 })

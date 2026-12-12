@@ -1,4 +1,4 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import { MatListModule } from '@angular/material/list';
 import { InfiniteScrollDirective } from 'ngx-infinite-scroll';
 import { MatCardModule } from '@angular/material/card';
@@ -12,7 +12,6 @@ import { Chance } from 'chance';
   selector: 'app-example-infinite-scroll',
   templateUrl: './example-infinite-scroll.component.html',
   styleUrl: './example-infinite-scroll.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [MatCardModule, NgScrollbarModule, MatListModule, InfiniteScrollDirective]
 })
 export class ExampleInfiniteScrollComponent {

@@ -1,13 +1,4 @@
-import {
-  Component,
-  effect,
-  computed,
-  untracked,
-  viewChild,
-  Signal,
-  ElementRef,
-  ChangeDetectionStrategy
-} from '@angular/core';
+import { Component, effect, computed, untracked, viewChild, Signal, ElementRef } from '@angular/core';
 import { SmoothScrollElement, SmoothScrollToElementOptions, SmoothScrollToOptions } from 'ngx-scrollbar/smooth-scroll';
 import { ViewportAdapter, ScrollContent } from './viewport';
 import { NgScrollbarCore } from './ng-scrollbar-core';
@@ -27,7 +18,6 @@ import { Scrollbars } from './scrollbars/scrollbars';
     </ng-scroll-content>
   `,
   styleUrl: 'viewport/scroll-viewport.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   hostDirectives: [{
     directive: ViewportAdapter,
     inputs: [

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject, OnInit } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { MatCardModule } from '@angular/material/card';
 import { TableModule } from 'primeng/table';
@@ -37,7 +37,6 @@ interface City {
   ],
   templateUrl: './example-prime-ng.component.html',
   styleUrl: './example-prime-ng.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class ExamplePrimeNgComponent implements OnInit {
 

@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { MatCardModule } from '@angular/material/card';
 import { MatButtonModule } from '@angular/material/button';
 import { NgScrollbarModule } from 'ngx-scrollbar';
@@ -10,7 +10,6 @@ import { NgScrollbarModule } from 'ngx-scrollbar';
   selector: 'app-example2',
   templateUrl: './example2.component.html',
   styleUrl: './example2.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [NgScrollbarModule, MatCardModule, MatButtonModule]
 })
 export class Example2Component {

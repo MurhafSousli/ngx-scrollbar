@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   host: {
@@ -7,7 +7,6 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
   selector: 'ng-scroll-content',
   template: '<ng-content/>',
   styleUrl: 'scroll-content.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class ScrollContent {
 }

@@ -1,4 +1,4 @@
-import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { Chance } from 'chance';
 import { OverviewContentComponent } from './overview-content/overview-content.component';
@@ -9,7 +9,6 @@ import { ScrollAnchor } from './scroll-anchor.directive';
   selector: 'app-example-scrollto-element',
   templateUrl: './example-scrollto-element.component.html',
   styleUrl: './example-scrollto-element.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [
     MatButtonModule,
     OverviewContentComponent,

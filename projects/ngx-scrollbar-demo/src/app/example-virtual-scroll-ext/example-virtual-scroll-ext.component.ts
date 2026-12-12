@@ -1,4 +1,4 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import { ScrollingModule } from '@angular/cdk/scrolling';
 import { MatCardModule } from '@angular/material/card';
 import { MatListModule } from '@angular/material/list';
@@ -12,7 +12,6 @@ import { NgScrollbarCdkVirtualScroll } from 'ngx-scrollbar/cdk';
   selector: 'app-example-virtual-scroll-ext',
   templateUrl: './example-virtual-scroll-ext.component.html',
   styleUrl: './example-virtual-scroll-ext.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [MatCardModule, NgScrollbarModule, ScrollingModule, MatListModule, NgScrollbarCdkVirtualScroll]
 })
 export class ExampleVirtualScrollExtComponent {

@@ -8,8 +8,7 @@ import {
   Renderer2,
   OnDestroy,
   ComponentRef,
-  ApplicationRef,
-  ChangeDetectionStrategy
+  ApplicationRef
 } from '@angular/core';
 import { ScrollContent } from './scroll-content';
 import { Scrollbars } from '../scrollbars/scrollbars';
@@ -20,7 +19,6 @@ import { NgScrollbarCore } from '../ng-scrollbar-core';
   selector: 'ng-scroll-viewport',
   template: '<ng-content/>',
   styleUrl: 'scroll-viewport.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class ScrollViewport extends NgScrollbarCore implements OnDestroy {
 

@@ -1,4 +1,4 @@
-import { Component, model, ModelSignal, ChangeDetectionStrategy } from '@angular/core';
+import { Component, model, ModelSignal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { MatSlideToggleModule } from '@angular/material/slide-toggle';
 
@@ -11,7 +11,6 @@ import { MatSlideToggleModule } from '@angular/material/slide-toggle';
     <mat-slide-toggle color="warn" [(ngModel)]="value().highlight">Highlight</mat-slide-toggle>
   `,
   styleUrl: './toggle-form.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [MatSlideToggleModule, FormsModule]
 })
 export class ToggleFormComponent {

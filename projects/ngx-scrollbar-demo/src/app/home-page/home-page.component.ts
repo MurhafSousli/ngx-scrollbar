@@ -1,4 +1,4 @@
-import { Component, inject, ChangeDetectionStrategy, } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { Platform } from '@angular/cdk/platform';
 import { LabComponent } from '../lab/lab.component';
 import { HeaderComponent } from '../shared/header/header.component';
@@ -17,7 +17,6 @@ import { Example5Component } from '../example5/example5.component';
     Example3Component,
     Example5Component
   ],
-  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class HomePageComponent {
   readonly platform: Platform = inject(Platform);

@@ -1,4 +1,4 @@
-import { Component, effect, ChangeDetectionStrategy } from '@angular/core';
+import { Component, effect } from '@angular/core';
 import { Observable, from } from 'rxjs';
 import { TrackAdapter } from './track-adapter';
 
@@ -6,7 +6,6 @@ import { TrackAdapter } from './track-adapter';
   selector: 'scrollbar-track-y',
   template: '<ng-content/>',
   styleUrl: './track.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [{ provide: TrackAdapter, useExisting: TrackYComponent }]
 })
 export class TrackYComponent extends TrackAdapter {
@@ -49,7 +48,6 @@ export class TrackYComponent extends TrackAdapter {
   selector: 'scrollbar-track-x',
   template: '<ng-content/>',
   styleUrl: './track.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   providers: [{ provide: TrackAdapter, useExisting: TrackXComponent }]
 })
 export class TrackXComponent extends TrackAdapter {

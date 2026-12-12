@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, signal, WritableSignal } from '@angular/core';
+import { Component, signal, WritableSignal } from '@angular/core';
 import { MatCard } from '@angular/material/card';
 import { NgxDatatableModule, ColumnMode } from '@swimlane/ngx-datatable';
 import { NgScrollbarExt } from 'ngx-scrollbar';
@@ -15,7 +15,6 @@ interface Employee {
   imports: [NgxDatatableModule, NgScrollbarExt, MatCard],
   templateUrl: './example-ngx-datatable.component.html',
   styleUrl: './example-ngx-datatable.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class ExampleNgxDatatableComponent {
 

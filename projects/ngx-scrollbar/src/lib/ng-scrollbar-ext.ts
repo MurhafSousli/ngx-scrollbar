@@ -15,8 +15,7 @@ import {
   ElementRef,
   ComponentRef,
   ApplicationRef,
-  WritableSignal,
-  ChangeDetectionStrategy
+  WritableSignal
 } from '@angular/core';
 import { SmoothScrollElement, SmoothScrollToElementOptions, SmoothScrollToOptions } from 'ngx-scrollbar/smooth-scroll';
 import { ScrollViewport, ViewportAdapter } from './viewport';
@@ -25,7 +24,6 @@ import { ScrollViewport, ViewportAdapter } from './viewport';
   selector: 'ng-scrollbar[externalViewport]',
   exportAs: 'ngScrollbar',
   template: '<ng-content/>',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   hostDirectives: [
     {
       directive: ViewportAdapter,

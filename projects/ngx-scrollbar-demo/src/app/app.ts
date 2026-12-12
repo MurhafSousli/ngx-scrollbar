@@ -1,11 +1,4 @@
-import {
-  Component,
-  inject,
-  signal,
-  OnInit,
-  WritableSignal,
-  ChangeDetectionStrategy
-} from '@angular/core';
+import { Component, inject, signal, OnInit, WritableSignal } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { BreakpointObserver, Breakpoints, BreakpointState } from '@angular/cdk/layout';
 import { MatIconModule } from '@angular/material/icon';
@@ -23,7 +16,6 @@ import { LogoComponent } from './shared/logo/logo.component';
   selector: 'app-root',
   templateUrl: './app.html',
   styleUrl: './app.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [
     RouterModule,
     NgScrollbarModule,

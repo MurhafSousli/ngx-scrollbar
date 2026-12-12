@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { MatTableModule } from '@angular/material/table';
 import { MatCardModule } from '@angular/material/card';
 import { NgScrollbar } from 'ngx-scrollbar';
@@ -27,7 +27,6 @@ const ELEMENT_DATA: PeriodicElement[] = [
   selector: 'app-example-mat-table',
   templateUrl: './example-mat-table.component.html',
   styleUrl: './example-mat-table.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [MatTableModule, MatCardModule, NgScrollbar]
 })
 export class ExampleMatTableComponent {

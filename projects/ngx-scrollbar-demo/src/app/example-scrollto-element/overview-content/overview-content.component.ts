@@ -1,12 +1,4 @@
-import {
-  Component,
-  inject,
-  signal,
-  afterNextRender,
-  OnDestroy,
-  WritableSignal,
-  ChangeDetectionStrategy
-} from '@angular/core';
+import { Component, inject, signal, afterNextRender, OnDestroy, WritableSignal } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { Subscription, tap } from 'rxjs';
 import { ViewportAdapter } from 'ngx-scrollbar';
@@ -19,7 +11,6 @@ import { ScrollContent } from '../scroll-content.directive';
     <anchor-link [links]="scrollContent.anchorsTree()" [activeLinkId]="activeLinkId()"/>
   `,
   styleUrl: './overview-content.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [AnchorLinkComponent]
 })
 export class OverviewContentComponent implements OnDestroy {

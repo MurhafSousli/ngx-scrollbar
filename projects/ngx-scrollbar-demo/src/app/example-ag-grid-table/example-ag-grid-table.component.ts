@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { AgGridAngular } from 'ag-grid-angular';
 import { NgScrollbarExt } from 'ngx-scrollbar';
 import {
@@ -20,7 +20,6 @@ ModuleRegistry.registerModules([
   selector: 'app-example-ag-grid-table',
   templateUrl: './example-ag-grid-table.component.html',
   styleUrl: './example-ag-grid-table.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [AgGridAngular, NgScrollbarExt]
 })
 export class ExampleAgGridTableComponent {

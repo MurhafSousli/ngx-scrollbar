@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Component } from '@angular/core';
 import { FormControl, FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { MatCardModule } from '@angular/material/card';
 import { MatInputModule } from '@angular/material/input';
@@ -10,7 +10,6 @@ import { NgScrollbarMatAutocomplete } from 'ngx-scrollbar/mat';
   selector: 'app-example-mat-autocomplete',
   templateUrl: './example-mat-autocomplete.component.html',
   styleUrl: './example-mat-autocomplete.component.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [
     FormsModule,
     MatCardModule,

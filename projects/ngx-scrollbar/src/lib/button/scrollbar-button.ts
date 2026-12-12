@@ -1,4 +1,4 @@
-import { Component, effect, untracked, input, InputSignal, ChangeDetectionStrategy } from '@angular/core';
+import { Component, effect, untracked, input, InputSignal } from '@angular/core';
 import { Direction } from '@angular/cdk/bidi';
 import {
   Observable,
@@ -42,7 +42,6 @@ const horizontalScrollStepFunc: Record<'ltr' | 'rtl', Record<'forward' | 'backwa
   selector: 'button[scrollbarButton]',
   templateUrl: './scrollbar-button.html',
   styleUrl: './scrollbar-button.scss',
-  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class ScrollbarButton extends PointerEventsAdapter {
 
